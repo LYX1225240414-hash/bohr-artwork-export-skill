@@ -1,0 +1,12 @@
+{
+  "file_name": "fig1.tif",
+  "format": "TIFF",
+  "width": {"value": 3.5, "unit": "in"},
+  "height": {"value": 2.5, "unit": "in"},
+  "resolution": "600 dpi",
+  "color_space": "RGB",
+  "compression": "LZW",
+  "font_family": "Arial",
+  "min_line_width": 0.75,
+  "max_file_size_kb": 8000
+}
