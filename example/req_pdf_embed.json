@@ -1,0 +1,12 @@
+{
+  "file_name": "fig2.pdf",
+  "format": "pdf",
+  "requirements": {
+    "physical_size": {"width": "3.5 in", "height": "2.5 in"},
+    "resolution": 600,
+    "color_mode": "RGB",
+    "embed_fonts": true,
+    "line_width_min": 0.5,
+    "max_file_size_mb": 4
+  }
+}
